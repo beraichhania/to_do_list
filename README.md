@@ -2,6 +2,10 @@
 Un de mes premiers programmes en Python...
 Petit programme en console pour gérer une liste de tâches.
 
+## Évolution du projet
+* **Version 1 (Console)** : premier programme en ligne de commande avec un menu interactif dans le terminal.
+* **Version 2 (Interface graphique)** : ajout d'une vraie fenêtre avec **Tkinter**, une palette de couleurs, un champ de saisie et des boutons cliquables.
+
 ## Fonctionnalités
 - Afficher les tâches numérotées, avec leur état ([ ] à faire / [X] faite)
 - Ajouter une tâche
